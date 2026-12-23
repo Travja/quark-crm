@@ -1,8 +1,8 @@
 <script lang="ts">
   import type { AdditionalPrint } from '@types/global';
-  import Pill from '$lib/ui/Pill.svelte';
+  import Pill from '#lib/ui/Pill.svelte';
   import { createEventDispatcher } from 'svelte';
-  import { formatCurrency } from '$lib/api/util';
+  import { formatCurrency } from '#lib/api/util.ts';
 
   interface Props {
     print: AdditionalPrint;

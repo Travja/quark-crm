@@ -10,15 +10,15 @@
     searchFilter,
     searchTerms,
     treeFilters
-  } from '$lib/data';
-  import StyledInput from '$lib/ui/StyledInput.svelte';
-  import { OrderStatus, TreeStatus } from '$lib/models/order';
-  import Modal from '$lib/Modal.svelte';
-  import LabeledInput from '$lib/ui/LabeledInput.svelte';
-  import OrderWidget from '$lib/ui/order/OrderWidget.svelte';
+  } from '#lib/data.ts';
+  import StyledInput from '#lib/ui/StyledInput.svelte';
+  import { OrderStatus, TreeStatus } from '#lib/models/order.ts';
+  import Modal from '#lib/Modal.svelte';
+  import LabeledInput from '#lib/ui/LabeledInput.svelte';
+  import OrderWidget from '#lib/ui/order/OrderWidget.svelte';
   import { onMount } from 'svelte';
-  import { clickOutside } from '$lib/api/clickoutside';
-  import Checkbox from '$lib/ui/Checkbox.svelte';
+  import { clickOutside } from '#lib/api/clickoutside.ts';
+  import Checkbox from '#lib/ui/Checkbox.svelte';
   import { fly } from 'svelte/transition';
 
   let filterBoxShown = $state(false);

@@ -1,14 +1,16 @@
 {
-  "extends": "./.svelte-kit/tsconfig.json",
+  "extends": "$app/tsconfig",
   "compilerOptions": {
-    "typeRoots": ["./src/@types"],
-    "isolatedModules": false,
+    "strict": false,
+    "typeRoots": ["./src/@types", "./node_modules"],
     "paths": {
       "@types": ["./src/@types"],
-      "@types/*": ["./src/@types/*"],
-      "$lib": ["./src/lib"],
-      "$lib/*": ["./src/lib/*"]
+      "@types/*": ["./src/@types/*"]
     },
     "allowSyntheticDefaultImports": true
-  }
+  },
+  "include": [
+    "src",
+    "vite.config.js"
+  ]
 }

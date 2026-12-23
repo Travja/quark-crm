@@ -1,8 +1,8 @@
 <script lang='ts'>
-  import CreateArtist from '$lib/ui/admin/CreateArtist.svelte';
-  import { artists }  from "$lib/data";
-  import ArtistWidget from "$lib/ui/artist/ArtistWidget.svelte";
-    import CreateUser from '$lib/ui/admin/CreateUser.svelte';
+  import CreateArtist from '#lib/ui/admin/CreateArtist.svelte';
+  import { artists }  from "#lib/data.ts";
+  import ArtistWidget from "#lib/ui/artist/ArtistWidget.svelte";
+    import CreateUser from '#lib/ui/admin/CreateUser.svelte';
 </script>
 
 <div>

@@ -13,7 +13,7 @@ import {
   TreeStatus,
   TreeStyle,
   TreeType
-} from '$lib/models/order';
+} from '#lib/models/order.ts';
 
 interface IFileSystemAPI {
   send(arg0: string, arg1: any): void;

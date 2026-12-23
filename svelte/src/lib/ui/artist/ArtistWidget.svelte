@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Artist } from '@types/global';
-  import Pill from '$lib/ui/Pill.svelte';
-  import { formatPhone } from "$lib/api/util.js";
+  import Pill from '#lib/ui/Pill.svelte';
+  import { formatPhone } from "#lib/api/util.js";
 
   interface Props {
     artist: Artist;

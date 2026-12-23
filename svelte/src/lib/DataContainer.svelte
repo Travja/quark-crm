@@ -1,6 +1,6 @@
 <script>
   import StyledInput from './ui/StyledInput.svelte';
-  import { Range } from '$lib/models/Range';
+  import { Range } from '#lib/models/Range.ts';
 
   let selectedRange = $state(Range.THIRTY_DAYS);
 

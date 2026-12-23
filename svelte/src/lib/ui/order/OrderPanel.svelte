@@ -1,7 +1,7 @@
 <script lang="ts">
   import { run } from 'svelte/legacy';
 
-  import LabeledInput from '$lib/ui/LabeledInput.svelte';
+  import LabeledInput from '#lib/ui/LabeledInput.svelte';
   import {
     AncestryType,
     BranchStyle,
@@ -14,7 +14,7 @@
     TreeStatus,
     TreeStyle,
     TreeType
-  } from '$lib/models/order';
+  } from '#lib/models/order.ts';
   import { onMount } from 'svelte';
   import { slide } from 'svelte/transition';
   import {
@@ -22,17 +22,17 @@
     getOrderStatusForegroundColor,
     getTreeStatusColor,
     getTreeStatusForegroundColor
-  } from '$lib/api/colors';
-  import { afetch, apiUrl } from '$lib/http';
-  import { artists } from '$lib/data';
+  } from '#lib/api/colors.ts';
+  import { afetch, apiUrl } from '#lib/http.ts';
+  import { artists } from '#lib/data.ts';
   import type { Customer, Order } from '@types/global';
-  import OrderFinancials from '$lib/ui/order/OrderFinancials.svelte';
-  import AdditionalPrintWidget from '$lib/ui/order/AdditionalPrintWidget.svelte';
-  import Pill from '$lib/ui/Pill.svelte';
-  import NewAdditionalPrint from '$lib/ui/order/NewAdditionalPrint.svelte';
+  import OrderFinancials from '#lib/ui/order/OrderFinancials.svelte';
+  import AdditionalPrintWidget from '#lib/ui/order/AdditionalPrintWidget.svelte';
+  import Pill from '#lib/ui/Pill.svelte';
+  import NewAdditionalPrint from '#lib/ui/order/NewAdditionalPrint.svelte';
   import { get } from 'svelte/store';
-  import Toggle from '$lib/ui/Toggle.svelte';
-  import StyledInput from '$lib/ui/StyledInput.svelte';
+  import Toggle from '#lib/ui/Toggle.svelte';
+  import StyledInput from '#lib/ui/StyledInput.svelte';
 
   interface Props {
     order: Order;

@@ -1,8 +1,8 @@
 <script lang="ts">
-  import { page } from '$app/stores';
+  import { page } from '$app/state';
 </script>
 
-{#if $page.status == 404}
+{#if page.status == 404}
   <div id="main">
     <div id="emoji">😨</div>
     <h1>Page not found!</h1>

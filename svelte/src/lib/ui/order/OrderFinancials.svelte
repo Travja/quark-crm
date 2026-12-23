@@ -4,9 +4,9 @@
     sumExpenses,
     sumOperatingCosts,
     totalOperatingCosts
-  } from '$lib/api/util';
+  } from '#lib/api/util.ts';
   import type { Order } from '@types/global';
-  import InsetInput from '$lib/ui/InsetInput.svelte';
+  import InsetInput from '#lib/ui/InsetInput.svelte';
 
   interface Props {
     order: Order;

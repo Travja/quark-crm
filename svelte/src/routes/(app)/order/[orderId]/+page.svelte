@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import type { Customer, Order } from '@types/global';
-  import OrderPanel from '$lib/ui/order/OrderPanel.svelte';
+  import OrderPanel from '#lib/ui/order/OrderPanel.svelte';
 
   interface Props {
     data: { order: Order };

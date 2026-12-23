@@ -1,8 +1,8 @@
 <script lang="ts">
-  import StyledInput from '$lib/ui/StyledInput.svelte';
+  import StyledInput from '#lib/ui/StyledInput.svelte';
   import type { ApiWindow } from '@types/global';
   import { onMount } from 'svelte';
-  import { _refreshToken, _token, apiUrl } from '$lib/http';
+  import { _refreshToken, _token, apiUrl } from '#lib/http.ts';
 
   let win: ApiWindow;
 

@@ -2,14 +2,14 @@
   import { run } from 'svelte/legacy';
 
   import type { Customer } from '@types/global';
-  import OrderWidget from '$lib/ui/order/OrderWidget.svelte';
+  import OrderWidget from '#lib/ui/order/OrderWidget.svelte';
   import { onMount } from 'svelte';
-  import { CustomerType } from '$lib/models/order';
-  import LabeledInput from '$lib/ui/LabeledInput.svelte';
-  import Pill from '$lib/ui/Pill.svelte';
-  import { isActive, sortOrders } from '$lib/data';
-  import { afetch, apiUrl } from '$lib/http';
-  import { sanitizeOrder } from "$lib/api/util";
+  import { CustomerType } from '#lib/models/order.ts';
+  import LabeledInput from '#lib/ui/LabeledInput.svelte';
+  import Pill from '#lib/ui/Pill.svelte';
+  import { isActive, sortOrders } from '#lib/data.ts';
+  import { afetch, apiUrl } from '#lib/http.ts';
+  import { sanitizeOrder } from "#lib/api/util.ts";
 
   interface Props {
     data: { customer: Customer };

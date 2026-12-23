@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { PrintSize, PrintType } from '$lib/models/order.js';
-  import InsetInput from '$lib/ui/InsetInput.svelte';
-  import Pill from '$lib/ui/Pill.svelte';
+  import { PrintSize, PrintType } from '#lib/models/order.ts';
+  import InsetInput from '#lib/ui/InsetInput.svelte';
+  import Pill from '#lib/ui/Pill.svelte';
   import type { AdditionalPrint } from '@types/global';
   import { createEventDispatcher } from 'svelte';
 

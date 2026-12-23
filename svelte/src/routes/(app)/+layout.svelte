@@ -1,8 +1,8 @@
 <script lang="ts">
-  import ReusableLayout from '$lib/ReusableLayout.svelte';
-  import LeftMenu from '$lib/LeftMenu.svelte';
+  import ReusableLayout from '#lib/ReusableLayout.svelte';
+  import LeftMenu from '#lib/LeftMenu.svelte';
   import { goto } from '$app/navigation';
-  import { roles } from '$lib/http';
+  import { roles } from '#lib/http.ts';
   import { onMount } from 'svelte';
   import type { ApiWindow } from 'global';
   interface Props {

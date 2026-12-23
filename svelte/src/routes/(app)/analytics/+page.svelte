@@ -1,15 +1,15 @@
 <script lang='ts'>
-  import StyledInput                           from '$lib/ui/StyledInput.svelte';
+  import StyledInput                           from '#lib/ui/StyledInput.svelte';
   import type { Moment }                       from 'moment';
   import moment                                from 'moment';
-  import Card                                  from '$lib/ui/Card.svelte';
-  import { formatCurrency }                    from '$lib/api/util';
-  import { afetch, apiUrl }                    from '$lib/http';
+  import Card                                  from '#lib/ui/Card.svelte';
+  import { formatCurrency }                    from '#lib/api/util.ts';
+  import { afetch, apiUrl }                    from '#lib/http.ts';
   import type { OperatingExpense, Statistics } from '@types/global';
-  import LabeledInput                          from '$lib/ui/LabeledInput.svelte';
-  import { formatDate }                        from '$lib/api/util.js';
-  import InsetInput                            from '$lib/ui/InsetInput.svelte';
-  import Pill                                  from '$lib/ui/Pill.svelte';
+  import LabeledInput                          from '#lib/ui/LabeledInput.svelte';
+  import { formatDate }                        from '#lib/api/util.ts';
+  import InsetInput                            from '#lib/ui/InsetInput.svelte';
+  import Pill                                  from '#lib/ui/Pill.svelte';
 
   let startDate: Moment | string = $state(moment().subtract(1, 'days'));
   let endDate: Moment | string   = $state(moment());
