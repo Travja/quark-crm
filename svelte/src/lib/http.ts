@@ -5,7 +5,7 @@ import {
   writable,
   type Writable
 } from 'svelte/store';
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import type { ApiWindow } from 'global';
 
 export const apiUrl = import.meta.env.VITE_API_URL || 'http://localhost:3000';

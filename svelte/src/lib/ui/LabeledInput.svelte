@@ -1,8 +1,8 @@
 <!-- @migration-task Error while migrating Svelte code: This migration would change the name of a slot making the component unusable -->
 <script lang="ts">
-  import StyledInput from '$lib/ui/StyledInput.svelte';
+  import StyledInput from '#lib/ui/StyledInput.svelte';
   import { onMount } from 'svelte';
-  import { deepEqual } from '$lib/api/util';
+  import { deepEqual } from '#lib/api/util.ts';
 
   export let id: string = undefined;
   export let value: any = undefined;

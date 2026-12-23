@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { afetch, apiUrl } from '$lib/http';
+import { afetch, apiUrl } from '#lib/http.ts';
 import type { Customer } from 'global';
 
 /** @type {import('./$types').PageLoad} */

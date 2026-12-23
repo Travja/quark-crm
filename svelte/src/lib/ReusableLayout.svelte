@@ -1,6 +1,6 @@
 <script lang="ts">
   import '../app.css';
-  import TitleBar from '$lib/TitleBar.svelte';
+  import TitleBar from '#lib/TitleBar.svelte';
   import { onDestroy, onMount } from 'svelte';
   import type { ApiWindow } from 'global.js';
   interface Props {

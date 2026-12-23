@@ -1,4 +1,4 @@
-import { OrderStatus, TreeStatus } from '$lib/models/order';
+import { OrderStatus, TreeStatus } from '#lib/models/order.ts';
 
 export const getOrderStatusColor = (orderStatus: OrderStatus) => {
   switch (orderStatus) {

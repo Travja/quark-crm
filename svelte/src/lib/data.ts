@@ -6,7 +6,7 @@ import {
   writable
 } from 'svelte/store';
 import { OrderStatus, TreeStatus } from './models/order';
-import { afetch, apiUrl } from '$lib/http';
+import { afetch, apiUrl } from '#lib/http.ts';
 // @ts-ignore
 import type { Artist, Order, SearchFilter } from '@types/global';
 

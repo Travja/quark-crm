@@ -48,7 +48,9 @@
         "nsis"
       ],
       "icon": "electron/quark-logo.png",
-      "publisherName": "Travja",
+      "signtoolOptions": {
+        "publisherName": "Travja"
+      },
       "verifyUpdateCodeSignature": false
     },
     "linux": {
@@ -72,6 +74,11 @@
     "electron-updater": "^6.3.9"
   },
   "overrides": {
-    "cookie": "1.0.2"
+    "cookie": "1.0.2",
+    "tar": "^8.1.12",
+    "plist": "^5.2.2",
+    "semver@^7.0.0": "^7.8.6",
+    "minimatch@^9.0.0": "^11.0.22",
+    "minimatch@^10.0.0": "^11.0.22"
   }
 }

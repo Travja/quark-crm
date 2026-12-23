@@ -1,7 +1,7 @@
 // @ts-ignore
 import type { Order } from '@types/global';
 import { get } from 'svelte/store';
-import { artists } from '$lib/data';
+import { artists } from '#lib/data.ts';
 
 const dateFormat = new Intl.DateTimeFormat('en-US', {
   dateStyle: 'medium'

@@ -1,5 +1,5 @@
 import type { LayoutLoad } from '../../.svelte-kit/types/src/routes/$types';
-import { _refreshToken, _token } from '$lib/http';
+import { _refreshToken, _token } from '#lib/http.ts';
 
 export const ssr = false;
 

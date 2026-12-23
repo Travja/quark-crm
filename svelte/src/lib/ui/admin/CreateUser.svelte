@@ -1,10 +1,10 @@
 <script lang="ts">
   import { preventDefault } from 'svelte/legacy';
 
-  import { afetch, apiUrl } from '$lib/http.js';
+  import { afetch, apiUrl } from '#lib/http.ts';
   import type { Artist, User } from 'global.js';
-  import LabeledInput from '$lib/ui/LabeledInput.svelte';
-  import { artists, refreshArtists } from '$lib/data';
+  import LabeledInput from '#lib/ui/LabeledInput.svelte';
+  import { artists, refreshArtists } from '#lib/data.ts';
   interface Props {
     children?: import('svelte').Snippet;
   }
